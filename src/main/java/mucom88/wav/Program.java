@@ -167,7 +167,7 @@ public class Program {
                     break;
                 }
 
-//logger.log(Level.TRACE, String.format("%d  %d",frames[0],frames[1]));
+//logger.log(Level.TRACE, "%d  %d".formatted(frames[0], frames[1]));
                 ww.write(frames, 0, samplingBuffer);
             }
 

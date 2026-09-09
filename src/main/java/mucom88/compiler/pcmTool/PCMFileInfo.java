@@ -216,7 +216,7 @@ class PCMFileInfo {
 
                     int bytepersec = (buf[p + 8] & 0xff) + (buf[p + 9] & 0xff) * 0x100 + (buf[p + 10] & 0xff) * 0x1_0000 + ((buf[p + 11] & 0xff) * 0x100_0000);
                     if (bytepersec != 8000) {
-//                        msgBox.setWrnMsg(String.Format("PCM files: Average data percentage different from specification.(%s)", bytepersec));
+//                        logger.log(Level.TRACE, "PCM files: Average data percentage different from specification.(%s)".formatted(bytepersec));
 //                        return null;
                     }
 
