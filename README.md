@@ -23,6 +23,7 @@ currently this project has no good player, use [vavi-sound-mdplayer](https://git
 
  * http://iwamoo.seesaa.net/article/496523476.html
  * https://github.com/DM-88mkII
+ * https://github.com/DM-88mkII/FM-MusicLibrary
 
 ### File Types
 

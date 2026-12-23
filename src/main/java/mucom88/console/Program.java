@@ -80,7 +80,7 @@ public class Program {
                 }
 logger.log(Level.DEBUG, srcFile + " -> " + destFileName);
                 if (!Files.exists(path)) {
-                    logger.log(Level.ERROR, String.format(rb.getString("E0601"), srcFile));
+                    logger.log(Level.ERROR, rb.getString("E0601").formatted(srcFile));
                     return;
                 }
 
